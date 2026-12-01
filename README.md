@@ -1,7 +1,7 @@
 # Ysobelle Carlos and Arcel Felosoporeadme
 
 ## about 
-This repository is for our branching and merge conflicts activity.
+We are Grade 9 scholars at Philippine Science High School – SOCCSKSARGEN Region Campus collaborating on Git workflows.
 
 ## contacts
 Ask questions through the issue tab.
