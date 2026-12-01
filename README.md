@@ -1,7 +1,7 @@
 # Ysobelle Carlos and Arcel Felosoporeadme
 
 ## about 
-This repository is for our branching and merge conflicts activity.
+This activivty is about for our Comsci 3 class (section Lithium)
 
 ## contacts
 Ask questions through the issue tab.
